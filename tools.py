@@ -8,7 +8,7 @@ from langchain.tools import tool
 from tavily import TavilyClient
 from bs4 import BeautifulSoup
 from rich import print
-llm = ChatOpenAI(model="mistralai/mistral-large-2512", base_url="https://api.xkiro.com/v1")
+llm = ChatOpenAI(model="qwen/qwen3.8-max:free", base_url="https://api.xkiro.com/v1")
 
 
 tavily = TavilyClient()
